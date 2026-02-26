@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\usercontrols\\admin\\admindashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\usercontrols\\admin\\admindashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\aiubbusmanagementsystem\\usercontrols\\student\\studentdashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\usercontrols\\student\\studentdashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\usercontrols\\student\\studentdashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\usercontrols\\student\\studentdashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\usercontrols\\student\\studentdashboardcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\usercontrols\\student\\studentdashboardcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\repositories\\travelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\repositories\\travelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\usercontrols\\admin\\admindashboardcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\usercontrols\\admin\\admindashboardcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\aiubbusmanagementsystem\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\usercontrols\\admin\\admindashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\usercontrols\\admin\\admindashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\repositories\\busassignmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\repositories\\busassignmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|c:\\users\\salma\\source\\repos\\aiubbusmanagementsystem\\aiubbusmanagementsystem\\usercontrols\\driver\\driverdashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63C2672B-80D0-4D31-894C-D2B5572E3406}|AiubBusManagementSystem\\AiubBusManagementSystem.csproj|solutionrelative:aiubbusmanagementsystem\\usercontrols\\driver\\driverdashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminDashboardControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.cs [Design]",
+              "RelativeToolTip": "AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:02:35.406Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentDashboardControl.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.cs [Design]",
+              "RelativeToolTip": "AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:00:17.211Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentDashboardControl.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.cs",
+              "RelativeToolTip": "AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.cs",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAYwDUBAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:05:57.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\Services\\StudentService.cs",
+              "RelativeToolTip": "AiubBusManagementSystem\\Services\\StudentService.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAcwHsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:03:57.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentDashboardControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.Designer.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.Designer.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.Designer.cs",
+              "RelativeToolTip": "AiubBusManagementSystem\\UserControls\\Student\\StudentDashboardControl.Designer.cs",
+              "ViewState": "AgIAANIBAAAAAAAAAAAswOABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:51:16.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TravelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\Repositories\\TravelRepository.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\Repositories\\TravelRepository.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\Repositories\\TravelRepository.cs",
+              "RelativeToolTip": "AiubBusManagementSystem\\Repositories\\TravelRepository.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAAkBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:11:01.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminDashboardControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.Designer.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.Designer.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.Designer.cs",
+              "RelativeToolTip": "AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:55:32.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegistrationForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\Forms\\RegistrationForm.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\Forms\\RegistrationForm.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\Forms\\RegistrationForm.cs [Design]",
+              "RelativeToolTip": "AiubBusManagementSystem\\Forms\\RegistrationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:59:24.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminDashboardControl.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.cs",
+              "RelativeToolTip": "AiubBusManagementSystem\\UserControls\\Admin\\AdminDashboardControl.cs",
+              "ViewState": "AgIAAMYBAAAAAAAAAADwv+MBAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:42:13.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BusAssignmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\Repositories\\BusAssignmentRepository.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\Repositories\\BusAssignmentRepository.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\Repositories\\BusAssignmentRepository.cs",
+              "RelativeToolTip": "AiubBusManagementSystem\\Repositories\\BusAssignmentRepository.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAhwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:03:44.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DriverDashboardControl.cs",
+              "DocumentMoniker": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Driver\\DriverDashboardControl.cs",
+              "RelativeDocumentMoniker": "AiubBusManagementSystem\\UserControls\\Driver\\DriverDashboardControl.cs",
+              "ToolTip": "C:\\Users\\salma\\source\\repos\\AiubBusManagementSystem\\AiubBusManagementSystem\\UserControls\\Driver\\DriverDashboardControl.cs",
+              "RelativeToolTip": "AiubBusManagementSystem\\UserControls\\Driver\\DriverDashboardControl.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T07:34:18.878Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
